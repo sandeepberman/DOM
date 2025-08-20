@@ -1,22 +1,25 @@
 
 var istatus = document.querySelector("h5");
-var addfriend = document.querySelector("#add")
-var removefriend = document.querySelector("#remove");
-var  btn = 0;
+var btnfriend = document.querySelector("#add")
+var  check = 0;
 // This script manages the status of a user as either "FRIEND" or "STRANGER"
 // Adding event listeners to the buttons to change the status
 // and color of the status text when clicked
-addfriend.addEventListener("click", function(){
-    if (btn === 0) {
+btnfriend.addEventListener("click", function(){
+    if (check === 0) {
           istatus.innerHTML = "FRIEND";
         istatus.style.color = "green";
-        btn = 1;
+        check = 1;
+        btnfriend.innerHTML = "Remove Friend";
+        btnfriend.style.backgroundColor = "red";
     }
   
     else {
         istatus.innerHTML = "STRANGER";
         istatus.style.color = "red";
-        btn = 0;
+        check = 0;
+        btnfriend.innerHTML = "Add Friend";
+        btnfriend.style.backgroundColor = "green";
     }
 });
 
